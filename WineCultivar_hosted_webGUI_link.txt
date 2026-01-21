@@ -1,0 +1,6 @@
+Name: Matthew Favour Imaobong
+Matric Number: 23CG034094
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Joblib
+Live URL: (Paste your Render link here once it's ready)
+GitHub repository link: https://github.com/4-FavDev/Wine_Cultivation_Project.git
